@@ -2,7 +2,7 @@
 
 A modern, accessible Kanban task-management application modeled after Linear and Trello. Built with React, TypeScript, and a normalized client-side state architecture for snappy drag-and-drop workflows, real-time filtering, and persistent local state.
 
-> **Live Demo:** _[Add your Vercel URL after deploying]_
+> **Live Demo:** [View Live Kanban Board](https://kanban-board-mvxf.vercel.app)
 
 ---
 
